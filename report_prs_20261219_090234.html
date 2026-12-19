@@ -259,37 +259,12 @@
                 
                 <tr class='color-0' data-status='Not Draft' data-user-group='humans' data-repo-group='monorepo'>
                     <td class='repo'>Netcracker/qubership-apihub</td>
-                    <td class='title'><a href='https://github.com/Netcracker/qubership-apihub/pull/1313' target='_blank'>fix(api-processor): temporarily disable REST collision content checks</a></td>
-                    <td class='author'>makeev-pavel</td>
-                    <td class='status'>Not Draft</td>
-                    <td class='ci'>
-                        
-                        <span class='ci-mark ci-progress' title='Checks are still running'>in progress</span>
-                        
-                    </td>
-                    <td class='approval'>not approved yet</td>
-                    <td class='age'>0 days</td>
-                    <td class='assignee'>alagishev</td>
-                    <td class='issues'>
-                        
-                    </td>
-                    <td class='comment'><div class='comment-clip' title='<!-- ai-autonomous-state --> ### AI review of 21ffcec You temporarily remove the REST content comparator from `restApiBuilder`, so cross-document REST `operationId` collisions are again warnings and no longer block releases; the comparison implementation remains covered directly, with its integration suite skipped for later re-enablement. The new tests cover publication and incremental rebuild be…'><!-- ai-autonomous-state --> ### AI review of 21ffcec You temporarily remove the REST content comparator from `restApiBuilder`, so cross-document REST `operati…</div></td>
-                    <td class='attention'>
-                        
-                            <span class="attention-icon">❗</span>
-                            <div class="attention-text">No linked issues and title does not start with 'chore', 'doc', or 'tech'<br/>No linked issues and not assigned to any GitHub Project</div>
-                        
-                    </td>
-                </tr>
-                
-                <tr class='color-0' data-status='Not Draft' data-user-group='humans' data-repo-group='monorepo'>
-                    <td class='repo'>Netcracker/qubership-apihub</td>
-                    <td class='title'><a href='https://github.com/Netcracker/qubership-apihub/pull/1311' target='_blank'>perf(api-processor): skip apiDiff for identical REST, AsyncAPI, and GraphQL documents</a></td>
+                    <td class='title'><a href='https://github.com/Netcracker/qubership-apihub/pull/1314' target='_blank'>fix(api-diff): stop marking clean siblings dirty during denormalization</a></td>
                     <td class='author'>JayLim2</td>
                     <td class='status'>Not Draft</td>
                     <td class='ci'>
                         
-                        <span class='ci-mark ci-green' title='No failing checks'>green</span>
+                        <span class='ci-mark ci-red' title='At least one check failed'>red</span>
                         
                     </td>
                     <td class='approval'>not approved yet</td>
@@ -297,12 +272,11 @@
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
-                    </td>
-                    <td class='comment'><div class='comment-clip' title='<!-- ai-autonomous-state --> ### AI review of 6f0970c The change skips parsing and `apiDiff` work for identical REST, AsyncAPI, and GraphQL documents; REST prefix-group comparisons apply the shortcut after filtering. It adds unit coverage for the no-op result and key metadata and grouping cases, and I found no correctness or contract issue. **Risk: low.** If an equality check misclassifies a chan…'><!-- ai-autonomous-state --> ### AI review of 6f0970c The change skips parsing and `apiDiff` work for identical REST, AsyncAPI, and GraphQL documents; REST pre…</div></td>
-                    <td class='attention'>
+                            <a href='https://github.com/Netcracker/qubership-apihub/issues/1296' target='_blank'>Benchmark api-diff against api-smart-diff and profile performance regressions</a>
                         
-                            <span class="attention-icon">❗</span>
-                            <div class="attention-text">No linked issues and title does not start with 'chore', 'doc', or 'tech'<br/>No linked issues and not assigned to any GitHub Project</div>
+                    </td>
+                    <td class='comment'><div class='comment-clip' title='<!-- ai-autonomous-state --> ### AI review of 12515bf You add a cycle-safe reverse-parent index to api-diff denormalization so clean sibling subtrees can have normalized defaults removed without changing diff-bearing branches. You add regressions for cyclic OpenAPI schemas and mixed OpenAPI 3.0/3.1 comparisons. The change affects the shared api-diff library and its consumer images; I found no act…'><!-- ai-autonomous-state --> ### AI review of 12515bf You add a cycle-safe reverse-parent index to api-diff denormalization so clean sibling subtrees can have…</div></td>
+                    <td class='attention'>
                         
                     </td>
                 </tr>
@@ -318,7 +292,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>1 days</td>
+                    <td class='age'>2 days</td>
                     <td class='assignee'>alagishev</td>
                     <td class='issues'>
                         
@@ -342,7 +316,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>1 days</td>
+                    <td class='age'>2 days</td>
                     <td class='assignee'>alagishev</td>
                     <td class='issues'>
                         
@@ -366,7 +340,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>3 days</td>
+                    <td class='age'>4 days</td>
                     <td class='assignee'>alagishev</td>
                     <td class='issues'>
                         
@@ -390,7 +364,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>4 days</td>
+                    <td class='age'>5 days</td>
                     <td class='assignee'>alagishev</td>
                     <td class='issues'>
                         
@@ -415,7 +389,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>4 days</td>
+                    <td class='age'>5 days</td>
                     <td class='assignee'>alagishev</td>
                     <td class='issues'>
                         
@@ -440,7 +414,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>4 days</td>
+                    <td class='age'>5 days</td>
                     <td class='assignee'>alagishev</td>
                     <td class='issues'>
                         
@@ -461,66 +435,16 @@
                     <td class='status'>Not Draft</td>
                     <td class='ci'>
                         
-                        <span class='ci-mark ci-progress' title='Checks are still running'>in progress</span>
+                        <span class='ci-mark ci-green' title='No failing checks'>green</span>
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>4 days</td>
+                    <td class='age'>5 days</td>
                     <td class='assignee'>alagishev</td>
                     <td class='issues'>
                         
                     </td>
                     <td class='comment'><div class='comment-clip' title='**Severity:** `risky` **Dependency change:** `github-markdown-css` `5.1.0` to `5.9.0` in `frontend/ui/packages/portal/package.json` and `frontend/ui/packages/shared/package.json`. **Upstream changes:** Releases [`v5.2.0` through `v5.9.0`](https://github.com/sindresorhus/github-markdown-css/releases/tag/v5.9.0) regenerated the stylesheet from newer GitHub Primer CSS ([`v5.1.0...v5.9.0` diff](https…'>**Severity:** `risky` **Dependency change:** `github-markdown-css` `5.1.0` to `5.9.0` in `frontend/ui/packages/portal/package.json` and `frontend/ui/packages/s…</div></td>
-                    <td class='attention'>
-                        
-                            <span class="attention-icon">❗</span>
-                            <div class="attention-text">No linked issues and not assigned to any GitHub Project</div>
-                        
-                    </td>
-                </tr>
-                
-                <tr class='color-0' data-status='Not Draft' data-user-group='other-bots' data-repo-group='monorepo'>
-                    <td class='repo'>Netcracker/qubership-apihub</td>
-                    <td class='title'><a href='https://github.com/Netcracker/qubership-apihub/pull/1283' target='_blank'>chore: deps: Update dependency @types/node to v24.19.5</a></td>
-                    <td class='author'>renovate[bot]</td>
-                    <td class='status'>Not Draft</td>
-                    <td class='ci'>
-                        
-                        <span class='ci-mark ci-progress' title='Checks are still running'>in progress</span>
-                        
-                    </td>
-                    <td class='approval'>approved</td>
-                    <td class='age'>4 days</td>
-                    <td class='assignee'>alagishev</td>
-                    <td class='issues'>
-                        
-                    </td>
-                    <td class='comment'><div class='comment-clip' title=''></div></td>
-                    <td class='attention'>
-                        
-                            <span class="attention-icon">❗</span>
-                            <div class="attention-text">No linked issues and not assigned to any GitHub Project</div>
-                        
-                    </td>
-                </tr>
-                
-                <tr class='color-0' data-status='Not Draft' data-user-group='other-bots' data-repo-group='monorepo'>
-                    <td class='repo'>Netcracker/qubership-apihub</td>
-                    <td class='title'><a href='https://github.com/Netcracker/qubership-apihub/pull/1281' target='_blank'>chore: deps: Update dependency @fontsource/ibm-plex-sans to v5.3.1</a></td>
-                    <td class='author'>renovate[bot]</td>
-                    <td class='status'>Not Draft</td>
-                    <td class='ci'>
-                        
-                        <span class='ci-mark ci-progress' title='Checks are still running'>in progress</span>
-                        
-                    </td>
-                    <td class='approval'>approved</td>
-                    <td class='age'>4 days</td>
-                    <td class='assignee'>alagishev</td>
-                    <td class='issues'>
-                        
-                    </td>
-                    <td class='comment'><div class='comment-clip' title=''></div></td>
                     <td class='attention'>
                         
                             <span class="attention-icon">❗</span>
@@ -540,7 +464,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>6 days</td>
+                    <td class='age'>7 days</td>
                     <td class='assignee'>alagishev</td>
                     <td class='issues'>
                         
@@ -565,7 +489,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>7 days</td>
+                    <td class='age'>8 days</td>
                     <td class='assignee'>alagishev</td>
                     <td class='issues'>
                         
@@ -589,7 +513,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>7 days</td>
+                    <td class='age'>8 days</td>
                     <td class='assignee'>alagishev</td>
                     <td class='issues'>
                         
@@ -609,11 +533,11 @@
                     <td class='status'>Not Draft</td>
                     <td class='ci'>
                         
-                        <span class='ci-mark ci-red' title='At least one check failed'>red</span>
+                        <span class='ci-mark ci-green' title='No failing checks'>green</span>
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>10 days</td>
+                    <td class='age'>11 days</td>
                     <td class='assignee'>alagishev</td>
                     <td class='issues'>
                         
@@ -622,7 +546,7 @@
                     <td class='attention'>
                         
                             <span class="attention-icon">❗</span>
-                            <div class="attention-text">No linked issues and not assigned to any GitHub Project</div>
+                            <div class="attention-text">PR open for more than 10 days<br/>No linked issues and not assigned to any GitHub Project</div>
                         
                     </td>
                 </tr>
@@ -638,7 +562,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>11 days</td>
+                    <td class='age'>12 days</td>
                     <td class='assignee'>alagishev</td>
                     <td class='issues'>
                         
@@ -663,7 +587,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>11 days</td>
+                    <td class='age'>12 days</td>
                     <td class='assignee'>alagishev</td>
                     <td class='issues'>
                         
@@ -684,11 +608,11 @@
                     <td class='status'>Not Draft</td>
                     <td class='ci'>
                         
-                        <span class='ci-mark ci-green' title='No failing checks'>green</span>
+                        <span class='ci-mark ci-red' title='At least one check failed'>red</span>
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>11 days</td>
+                    <td class='age'>12 days</td>
                     <td class='assignee'>alagishev</td>
                     <td class='issues'>
                         
@@ -713,7 +637,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>11 days</td>
+                    <td class='age'>12 days</td>
                     <td class='assignee'>alagishev</td>
                     <td class='issues'>
                         
@@ -738,7 +662,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>13 days</td>
+                    <td class='age'>14 days</td>
                     <td class='assignee'>alagishev</td>
                     <td class='issues'>
                         
@@ -765,7 +689,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>14 days</td>
+                    <td class='age'>15 days</td>
                     <td class='assignee'>alagishev</td>
                     <td class='issues'>
                         
@@ -792,7 +716,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>15 days</td>
+                    <td class='age'>16 days</td>
                     <td class='assignee'>alagishev</td>
                     <td class='issues'>
                         
@@ -817,7 +741,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>16 days</td>
+                    <td class='age'>17 days</td>
                     <td class='assignee'>alagishev</td>
                     <td class='issues'>
                         
@@ -844,7 +768,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>16 days</td>
+                    <td class='age'>17 days</td>
                     <td class='assignee'>alagishev</td>
                     <td class='issues'>
                         
@@ -867,11 +791,11 @@
                     <td class='status'>Not Draft</td>
                     <td class='ci'>
                         
-                        <span class='ci-mark ci-red' title='At least one check failed'>red</span>
+                        <span class='ci-mark ci-green' title='No failing checks'>green</span>
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>18 days</td>
+                    <td class='age'>19 days</td>
                     <td class='assignee'>alagishev</td>
                     <td class='issues'>
                         
@@ -896,7 +820,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>31 days</td>
+                    <td class='age'>32 days</td>
                     <td class='assignee'>alagishev</td>
                     <td class='issues'>
                         
@@ -925,7 +849,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>31 days</td>
+                    <td class='age'>32 days</td>
                     <td class='assignee'>alagishev</td>
                     <td class='issues'>
                         
@@ -950,7 +874,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>31 days</td>
+                    <td class='age'>32 days</td>
                     <td class='assignee'>alagishev</td>
                     <td class='issues'>
                         
@@ -975,7 +899,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>31 days</td>
+                    <td class='age'>32 days</td>
                     <td class='assignee'>alagishev</td>
                     <td class='issues'>
                         
@@ -1000,7 +924,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>31 days</td>
+                    <td class='age'>32 days</td>
                     <td class='assignee'>alagishev</td>
                     <td class='issues'>
                         
@@ -1010,6 +934,83 @@
                         
                             <span class="attention-icon">❗</span>
                             <div class="attention-text">PR open for more than 10 days<br/>No linked issues and not assigned to any GitHub Project</div>
+                        
+                    </td>
+                </tr>
+                
+                <tr class='color-0' data-status='Not Draft' data-user-group='other-bots' data-repo-group='monorepo'>
+                    <td class='repo'>Netcracker/qubership-apihub</td>
+                    <td class='title'><a href='https://github.com/Netcracker/qubership-apihub/pull/1082' target='_blank'>chore: deps: Update dependency @asyncapi/parser to v3.6.6</a></td>
+                    <td class='author'>renovate[bot]</td>
+                    <td class='status'>Not Draft</td>
+                    <td class='ci'>
+                        
+                        <span class='ci-mark ci-red' title='At least one check failed'>red</span>
+                        
+                    </td>
+                    <td class='approval'>not approved yet</td>
+                    <td class='age'>32 days</td>
+                    <td class='assignee'>alagishev</td>
+                    <td class='issues'>
+                        
+                    </td>
+                    <td class='comment'><div class='comment-clip' title=''></div></td>
+                    <td class='attention'>
+                        
+                            <span class="attention-icon">❗</span>
+                            <div class="attention-text">PR open for more than 10 days<br/>No linked issues and not assigned to any GitHub Project</div>
+                        
+                    </td>
+                </tr>
+                
+                <tr class='color-0' data-status='Not Draft' data-user-group='other-bots' data-repo-group='monorepo'>
+                    <td class='repo'>Netcracker/qubership-apihub</td>
+                    <td class='title'><a href='https://github.com/Netcracker/qubership-apihub/pull/1080' target='_blank'>chore: deps: Replace dependency react-query with @tanstack/react-query ^4.0.5</a></td>
+                    <td class='author'>renovate[bot]</td>
+                    <td class='status'>Not Draft</td>
+                    <td class='ci'>
+                        
+                        <span class='ci-mark ci-red' title='At least one check failed'>red</span>
+                        
+                    </td>
+                    <td class='approval'>not approved yet</td>
+                    <td class='age'>32 days</td>
+                    <td class='assignee'>alagishev</td>
+                    <td class='issues'>
+                        
+                    </td>
+                    <td class='comment'><div class='comment-clip' title=''></div></td>
+                    <td class='attention'>
+                        
+                            <span class="attention-icon">❗</span>
+                            <div class="attention-text">PR open for more than 10 days<br/>No linked issues and not assigned to any GitHub Project</div>
+                        
+                    </td>
+                </tr>
+                
+                <tr class='color-0' data-status='Draft' data-user-group='humans' data-repo-group='monorepo'>
+                    <td class='repo'>Netcracker/qubership-apihub</td>
+                    <td class='title'><a href='https://github.com/Netcracker/qubership-apihub/pull/1056' target='_blank'>feat(ui): Java API libraries in the portal</a></td>
+                    <td class='author'>makeev-pavel</td>
+                    <td class='status'>Draft</td>
+                    <td class='ci'>
+                        
+                        <span class='ci-mark ci-green' title='No failing checks'>green</span>
+                        
+                    </td>
+                    <td class='approval'>not approved yet</td>
+                    <td class='age'>38 days</td>
+                    <td class='assignee'>alagishev</td>
+                    <td class='issues'>
+                        
+                            <a href='https://github.com/Netcracker/qubership-apihub/issues/788' target='_blank'>[FE] Java API package UI implementation</a>
+                        
+                    </td>
+                    <td class='comment'><div class='comment-clip' title='<!-- ai-autonomous-state --> ### AI review of 8c5c339 skipped The diff has 10719 changed lines in 113 files (lock files not counted), above the limit of 5000 lines or 150 files (AGENT_REVIEW_MAX_LINES, AGENT_REVIEW_MAX_FILES). An AI review of a diff this large costs much and finds little. Comment `/agent review force` to review it anyway. <sub>[Run](https://github.com/Netcracker/qubership-apihub/…'><!-- ai-autonomous-state --> ### AI review of 8c5c339 skipped The diff has 10719 changed lines in 113 files (lock files not counted), above the limit of 5000 l…</div></td>
+                    <td class='attention'>
+                        
+                            <span class="attention-icon">❗</span>
+                            <div class="attention-text">PR open for more than 10 days</div>
                         
                     </td>
                 </tr>
@@ -1030,7 +1031,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>99 days</td>
+                    <td class='age'>100 days</td>
                     <td class='assignee'>alagishev</td>
                     <td class='issues'>
                         
@@ -1075,7 +1076,7 @@
                         
                     </td>
                     <td class='approval'>approved</td>
-                    <td class='age'>56 days</td>
+                    <td class='age'>57 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -1100,7 +1101,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>89 days</td>
+                    <td class='age'>90 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -1127,7 +1128,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>93 days</td>
+                    <td class='age'>94 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -1152,7 +1153,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>94 days</td>
+                    <td class='age'>95 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -1179,7 +1180,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>99 days</td>
+                    <td class='age'>100 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -1206,7 +1207,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>176 days</td>
+                    <td class='age'>177 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -1231,7 +1232,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>239 days</td>
+                    <td class='age'>240 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -1261,7 +1262,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>45 days</td>
+                    <td class='age'>46 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -1288,7 +1289,7 @@
                         
                     </td>
                     <td class='approval'>approved</td>
-                    <td class='age'>55 days</td>
+                    <td class='age'>56 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -1313,7 +1314,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>72 days</td>
+                    <td class='age'>73 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -1340,7 +1341,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>170 days</td>
+                    <td class='age'>171 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -1365,7 +1366,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>490 days</td>
+                    <td class='age'>491 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -1392,7 +1393,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>569 days</td>
+                    <td class='age'>570 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -1419,7 +1420,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>569 days</td>
+                    <td class='age'>570 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -1446,7 +1447,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>633 days</td>
+                    <td class='age'>634 days</td>
                     <td class='assignee'>zloiadil</td>
                     <td class='issues'>
                         
@@ -1476,7 +1477,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>59 days</td>
+                    <td class='age'>60 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -1503,7 +1504,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>139 days</td>
+                    <td class='age'>140 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -1528,7 +1529,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>220 days</td>
+                    <td class='age'>221 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -1558,7 +1559,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>120 days</td>
+                    <td class='age'>121 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -1595,7 +1596,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>354 days</td>
+                    <td class='age'>355 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -1625,7 +1626,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>220 days</td>
+                    <td class='age'>221 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -1650,7 +1651,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>220 days</td>
+                    <td class='age'>221 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -1675,7 +1676,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>234 days</td>
+                    <td class='age'>235 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -1700,7 +1701,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>311 days</td>
+                    <td class='age'>312 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -1725,7 +1726,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>311 days</td>
+                    <td class='age'>312 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -1765,7 +1766,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>287 days</td>
+                    <td class='age'>288 days</td>
                     <td class='assignee'>b41ex</td>
                     <td class='issues'>
                         
@@ -1792,7 +1793,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>295 days</td>
+                    <td class='age'>296 days</td>
                     <td class='assignee'>b41ex</td>
                     <td class='issues'>
                         
@@ -1814,75 +1815,6 @@
                 
                 
                 <tr class='color-0' data-status='Draft' data-user-group='humans' data-repo-group='archived'>
-                    <td class='repo'>Netcracker/qubership-apihub-api-diff</td>
-                    <td class='title'><a href='https://github.com/Netcracker/qubership-apihub-api-diff/pull/68' target='_blank'>feat: introduce classifyRuleId's for rules</a></td>
-                    <td class='author'>b41ex</td>
-                    <td class='status'>Draft</td>
-                    <td class='ci'>
-                        
-                        <span class='ci-mark ci-green' title='No failing checks'>green</span>
-                        
-                    </td>
-                    <td class='approval'>not approved yet</td>
-                    <td class='age'>251 days</td>
-                    <td class='assignee'>Empty</td>
-                    <td class='issues'>
-                        
-                            <a href='https://github.com/Netcracker/qubership-apihub/issues/503' target='_blank'>[FE] BWC engine - separate change identification and classification</a>
-                        
-                    </td>
-                    <td class='comment'><div class='comment-clip' title=''></div></td>
-                    <td class='attention'>
-                        
-                            <span class="attention-icon">❗</span>
-                            <div class="attention-text">PR open for more than 10 days</div>
-                        
-                    </td>
-                </tr>
-                
-                <tr class='color-0' data-status='Not Draft' data-user-group='humans' data-repo-group='archived'>
-                    <td class='repo'>Netcracker/qubership-apihub-api-diff</td>
-                    <td class='title'><a href='https://github.com/Netcracker/qubership-apihub-api-diff/pull/64' target='_blank'>feat: rules reclassification part 1</a></td>
-                    <td class='author'>vOrigins</td>
-                    <td class='status'>Not Draft</td>
-                    <td class='ci'>
-                        
-                        <span class='ci-mark ci-none'>no checks</span>
-                        
-                    </td>
-                    <td class='approval'>not approved yet</td>
-                    <td class='age'>287 days</td>
-                    <td class='assignee'>b41ex</td>
-                    <td class='issues'>
-                        
-                            <a href='https://github.com/Netcracker/qubership-apihub/issues/250' target='_blank'>[FE] api-diff rules reclassification - part 1</a>
-                        
-                    </td>
-                    <td class='comment'><div class='comment-clip' title=''></div></td>
-                    <td class='attention'>
-                        
-                            <span class="attention-icon">❗</span>
-                            <div class="attention-text">PR open for more than 10 days</div>
-                        
-                    </td>
-                </tr>
-                
-            
-                
-                    
-                
-                
-            
-                
-                    
-                
-                
-            
-                
-                    
-                
-                
-                <tr class='color-3' data-status='Draft' data-user-group='humans' data-repo-group='archived'>
                     <td class='repo'>Netcracker/qubership-apihub-api-doc-viewer</td>
                     <td class='title'><a href='https://github.com/Netcracker/qubership-apihub-api-doc-viewer/pull/83' target='_blank'>feat!: New `OpenApiOperationViewer` and `OpenApiOperationDiffsViewer` instead of legacy analogues from `apispec-view`</a></td>
                     <td class='author'>JayLim2</td>
@@ -1893,7 +1825,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>59 days</td>
+                    <td class='age'>60 days</td>
                     <td class='assignee'>alagishev</td>
                     <td class='issues'>
                         
@@ -1913,6 +1845,75 @@
                 
                     
                 
+                
+            
+                
+                    
+                
+                
+            
+                
+                    
+                
+                
+            
+                
+                    
+                
+                
+                <tr class='color-4' data-status='Draft' data-user-group='humans' data-repo-group='archived'>
+                    <td class='repo'>Netcracker/qubership-apihub-api-diff</td>
+                    <td class='title'><a href='https://github.com/Netcracker/qubership-apihub-api-diff/pull/68' target='_blank'>feat: introduce classifyRuleId's for rules</a></td>
+                    <td class='author'>b41ex</td>
+                    <td class='status'>Draft</td>
+                    <td class='ci'>
+                        
+                        <span class='ci-mark ci-green' title='No failing checks'>green</span>
+                        
+                    </td>
+                    <td class='approval'>not approved yet</td>
+                    <td class='age'>252 days</td>
+                    <td class='assignee'>Empty</td>
+                    <td class='issues'>
+                        
+                            <a href='https://github.com/Netcracker/qubership-apihub/issues/503' target='_blank'>[FE] BWC engine - separate change identification and classification</a>
+                        
+                    </td>
+                    <td class='comment'><div class='comment-clip' title=''></div></td>
+                    <td class='attention'>
+                        
+                            <span class="attention-icon">❗</span>
+                            <div class="attention-text">PR open for more than 10 days</div>
+                        
+                    </td>
+                </tr>
+                
+                <tr class='color-4' data-status='Not Draft' data-user-group='humans' data-repo-group='archived'>
+                    <td class='repo'>Netcracker/qubership-apihub-api-diff</td>
+                    <td class='title'><a href='https://github.com/Netcracker/qubership-apihub-api-diff/pull/64' target='_blank'>feat: rules reclassification part 1</a></td>
+                    <td class='author'>vOrigins</td>
+                    <td class='status'>Not Draft</td>
+                    <td class='ci'>
+                        
+                        <span class='ci-mark ci-none'>no checks</span>
+                        
+                    </td>
+                    <td class='approval'>not approved yet</td>
+                    <td class='age'>288 days</td>
+                    <td class='assignee'>b41ex</td>
+                    <td class='issues'>
+                        
+                            <a href='https://github.com/Netcracker/qubership-apihub/issues/250' target='_blank'>[FE] api-diff rules reclassification - part 1</a>
+                        
+                    </td>
+                    <td class='comment'><div class='comment-clip' title=''></div></td>
+                    <td class='attention'>
+                        
+                            <span class="attention-icon">❗</span>
+                            <div class="attention-text">PR open for more than 10 days</div>
+                        
+                    </td>
+                </tr>
                 
             
                 
@@ -1950,7 +1951,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>255 days</td>
+                    <td class='age'>256 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -1975,7 +1976,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>269 days</td>
+                    <td class='age'>270 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -2000,7 +2001,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>290 days</td>
+                    <td class='age'>291 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -2025,7 +2026,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>332 days</td>
+                    <td class='age'>333 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -2070,7 +2071,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>298 days</td>
+                    <td class='age'>299 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -2095,7 +2096,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>298 days</td>
+                    <td class='age'>299 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -2145,7 +2146,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>86 days</td>
+                    <td class='age'>87 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -2172,7 +2173,7 @@
                         
                     </td>
                     <td class='approval'>approved</td>
-                    <td class='age'>91 days</td>
+                    <td class='age'>92 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -2199,7 +2200,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>93 days</td>
+                    <td class='age'>94 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -2226,7 +2227,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>142 days</td>
+                    <td class='age'>143 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
