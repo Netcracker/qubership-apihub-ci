@@ -259,23 +259,70 @@
                 
                 <tr class='color-0' data-status='Not Draft' data-user-group='humans' data-repo-group='monorepo'>
                     <td class='repo'>Netcracker/qubership-apihub</td>
-                    <td class='title'><a href='https://github.com/Netcracker/qubership-apihub/pull/1344' target='_blank'>fix: Show version labels in Activity History</a></td>
+                    <td class='title'><a href='https://github.com/Netcracker/qubership-apihub/pull/1350' target='_blank'>fix(api-processor): fall back to field name for empty GraphQL titles</a></td>
                     <td class='author'>alagishev</td>
+                    <td class='status'>Not Draft</td>
+                    <td class='ci'>
+                        
+                        <span class='ci-mark ci-progress' title='Checks are still running'>in progress</span>
+                        
+                    </td>
+                    <td class='approval'>approved</td>
+                    <td class='age'>0 days</td>
+                    <td class='assignee'>alagishev</td>
+                    <td class='issues'>
+                        
+                    </td>
+                    <td class='comment'><div class='comment-clip' title='<!-- ai-autonomous-state --> ### AI review of d38c498 You now fall back to the raw GraphQL field name when title-casing strips an underscore-only name, and add regression coverage for `_`, `__`, and a regular field. This is a focused fix for package validation, and I found no defect in the diff. **Risk: low.** Without this fallback, a GraphQL root field made only of underscores can produce an emp…'><!-- ai-autonomous-state --> ### AI review of d38c498 You now fall back to the raw GraphQL field name when title-casing strips an underscore-only name, and add…</div></td>
+                    <td class='attention'>
+                        
+                            <span class="attention-icon">❗</span>
+                            <div class="attention-text">No linked issues and title does not start with 'chore', 'doc', or 'tech'<br/>No linked issues and not assigned to any GitHub Project</div>
+                        
+                    </td>
+                </tr>
+                
+                <tr class='color-0' data-status='Not Draft' data-user-group='humans' data-repo-group='monorepo'>
+                    <td class='repo'>Netcracker/qubership-apihub</td>
+                    <td class='title'><a href='https://github.com/Netcracker/qubership-apihub/pull/1345' target='_blank'>chore(pr-board): run screenshot tests on Podman and wslc with Playwright 1.66</a></td>
+                    <td class='author'>vOrigins</td>
                     <td class='status'>Not Draft</td>
                     <td class='ci'>
                         
                         <span class='ci-mark ci-red' title='At least one check failed'>red</span>
                         
                     </td>
-                    <td class='approval'>not approved yet</td>
+                    <td class='approval'>approved</td>
                     <td class='age'>0 days</td>
+                    <td class='assignee'>alagishev</td>
+                    <td class='issues'>
+                        
+                    </td>
+                    <td class='comment'><div class='comment-clip' title='<!-- ai-autonomous-state --> ### AI review of 6b2720f You add Podman and `wslc` support to the PR-board screenshot runner, enable local HTML reports and missing-baseline failures, and fix a browser test where scrolling could close the note panel. The change is limited to local contributor testing and documentation, and I found no correctness defect in the reviewed diff. **Risk: low.** An engine-s…'><!-- ai-autonomous-state --> ### AI review of 6b2720f You add Podman and `wslc` support to the PR-board screenshot runner, enable local HTML reports and missin…</div></td>
+                    <td class='attention'>
+                        
+                    </td>
+                </tr>
+                
+                <tr class='color-0' data-status='Not Draft' data-user-group='humans' data-repo-group='monorepo'>
+                    <td class='repo'>Netcracker/qubership-apihub</td>
+                    <td class='title'><a href='https://github.com/Netcracker/qubership-apihub/pull/1344' target='_blank'>fix: Show version labels in Activity History</a></td>
+                    <td class='author'>alagishev</td>
+                    <td class='status'>Not Draft</td>
+                    <td class='ci'>
+                        
+                        <span class='ci-mark ci-green' title='No failing checks'>green</span>
+                        
+                    </td>
+                    <td class='approval'>not approved yet</td>
+                    <td class='age'>1 days</td>
                     <td class='assignee'>alagishev</td>
                     <td class='issues'>
                         
                             <a href='https://github.com/Netcracker/qubership-apihub/issues/1329' target='_blank'>[Bug][FE] Activity History - incorrect wording "Changed versionLabels" instead of "Changed version labels" action</a>
                         
                     </td>
-                    <td class='comment'><div class='comment-clip' title=''></div></td>
+                    <td class='comment'><div class='comment-clip' title='CI failed in `ci-ok`, `e2e / e2e`, which this change does not cause: `e2e / e2e` failed at `Create the Kind cluster` because Docker could not bind host port `0.0.0.0:443/tcp`: the address was already in use. `ci-ok` failed because it reports the E2E job result. The commit changes only Portal activity formatting and tests; it does not change the Kind configuration or host port mapping. I reran the…'>CI failed in `ci-ok`, `e2e / e2e`, which this change does not cause: `e2e / e2e` failed at `Create the Kind cluster` because Docker could not bind host port `0…</div></td>
                     <td class='attention'>
                         
                     </td>
@@ -292,7 +339,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>1 days</td>
+                    <td class='age'>2 days</td>
                     <td class='assignee'>alagishev</td>
                     <td class='issues'>
                         
@@ -317,7 +364,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>1 days</td>
+                    <td class='age'>2 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -341,7 +388,7 @@
                         
                     </td>
                     <td class='approval'>approved</td>
-                    <td class='age'>1 days</td>
+                    <td class='age'>2 days</td>
                     <td class='assignee'>alagishev</td>
                     <td class='issues'>
                         
@@ -366,7 +413,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>1 days</td>
+                    <td class='age'>2 days</td>
                     <td class='assignee'>alagishev</td>
                     <td class='issues'>
                         
@@ -391,7 +438,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>1 days</td>
+                    <td class='age'>2 days</td>
                     <td class='assignee'>alagishev</td>
                     <td class='issues'>
                         
@@ -416,7 +463,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>1 days</td>
+                    <td class='age'>2 days</td>
                     <td class='assignee'>alagishev</td>
                     <td class='issues'>
                         
@@ -440,7 +487,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>1 days</td>
+                    <td class='age'>2 days</td>
                     <td class='assignee'>alagishev</td>
                     <td class='issues'>
                         
@@ -465,7 +512,7 @@
                         
                     </td>
                     <td class='approval'>approved</td>
-                    <td class='age'>2 days</td>
+                    <td class='age'>3 days</td>
                     <td class='assignee'>alagishev</td>
                     <td class='issues'>
                         
@@ -486,42 +533,18 @@
                     <td class='status'>Not Draft</td>
                     <td class='ci'>
                         
-                        <span class='ci-mark ci-progress' title='Checks are still running'>in progress</span>
+                        <span class='ci-mark ci-red' title='At least one check failed'>red</span>
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>6 days</td>
+                    <td class='age'>7 days</td>
                     <td class='assignee'>alagishev</td>
                     <td class='issues'>
                         
                             <a href='https://github.com/Netcracker/qubership-apihub/issues/1061' target='_blank'>[FE] new version notifications - UI part</a>
                         
                     </td>
-                    <td class='comment'><div class='comment-clip' title='**Minor.** The title becomes the squash commit and the release note. `docs/development/workflow.md` asks for the module name as the scope and an imperative summary, for example `feat(ui): show package publication notifications over SSE`. In the description, the checklist of the template is missing, the code block under "How to verify" is not closed, and the six suites now have 41 tests, not 39.'>**Minor.** The title becomes the squash commit and the release note. `docs/development/workflow.md` asks for the module name as the scope and an imperative sum…</div></td>
-                    <td class='attention'>
-                        
-                    </td>
-                </tr>
-                
-                <tr class='color-0' data-status='Not Draft' data-user-group='humans' data-repo-group='monorepo'>
-                    <td class='repo'>Netcracker/qubership-apihub</td>
-                    <td class='title'><a href='https://github.com/Netcracker/qubership-apihub/pull/1303' target='_blank'>fix: Sort document operation tags and preserve their collapse state</a></td>
-                    <td class='author'>alagishev</td>
-                    <td class='status'>Not Draft</td>
-                    <td class='ci'>
-                        
-                        <span class='ci-mark ci-green' title='No failing checks'>green</span>
-                        
-                    </td>
-                    <td class='approval'>not approved yet</td>
-                    <td class='age'>6 days</td>
-                    <td class='assignee'>alagishev</td>
-                    <td class='issues'>
-                        
-                            <a href='https://github.com/Netcracker/qubership-apihub/issues/1300' target='_blank'>[Bug][FE] Operations view of a document: search collapses the wrong tags, and the tag order is not stable</a>
-                        
-                    </td>
-                    <td class='comment'><div class='comment-clip' title=''></div></td>
+                    <td class='comment'><div class='comment-clip' title='### AI review follow-up on `6359dbfb` Re-checked `6359dbfb` against [the previous review](https://github.com/Netcracker/qubership-apihub/pull/1308#pullrequestreview-6388253582). You fixed the publishing-principal issue, but two bugs in the updated Playwright suites and a cache invalidation bug remain. #### 1. Publishing principal fixed, but two new bugs break the updated Playwright suites Every p…'>### AI review follow-up on `6359dbfb` Re-checked `6359dbfb` against [the previous review](https://github.com/Netcracker/qubership-apihub/pull/1308#pullrequestr…</div></td>
                     <td class='attention'>
                         
                     </td>
@@ -538,7 +561,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>8 days</td>
+                    <td class='age'>9 days</td>
                     <td class='assignee'>alagishev</td>
                     <td class='issues'>
                         
@@ -562,7 +585,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>9 days</td>
+                    <td class='age'>10 days</td>
                     <td class='assignee'>alagishev</td>
                     <td class='issues'>
                         
@@ -587,7 +610,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>9 days</td>
+                    <td class='age'>10 days</td>
                     <td class='assignee'>alagishev</td>
                     <td class='issues'>
                         
@@ -612,7 +635,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>9 days</td>
+                    <td class='age'>10 days</td>
                     <td class='assignee'>alagishev</td>
                     <td class='issues'>
                         
@@ -637,7 +660,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>9 days</td>
+                    <td class='age'>10 days</td>
                     <td class='assignee'>alagishev</td>
                     <td class='issues'>
                         
@@ -662,7 +685,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>11 days</td>
+                    <td class='age'>12 days</td>
                     <td class='assignee'>alagishev</td>
                     <td class='issues'>
                         
@@ -683,18 +706,18 @@
                     <td class='status'>Not Draft</td>
                     <td class='ci'>
                         
-                        <span class='ci-mark ci-green' title='No failing checks'>green</span>
+                        <span class='ci-mark ci-progress' title='Checks are still running'>in progress</span>
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>12 days</td>
+                    <td class='age'>13 days</td>
                     <td class='assignee'>alagishev</td>
                     <td class='issues'>
                         
                             <a href='https://github.com/Netcracker/qubership-apihub/issues/485' target='_blank'>[FE] Excess unclassified diff for change enum to string value (GraphQL)</a>
                         
                     </td>
-                    <td class='comment'><div class='comment-clip' title=''></div></td>
+                    <td class='comment'><div class='comment-clip' title='/agent update'>/agent update</div></td>
                     <td class='attention'>
                         
                             <span class="attention-icon">❗</span>
@@ -714,7 +737,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>12 days</td>
+                    <td class='age'>13 days</td>
                     <td class='assignee'>alagishev</td>
                     <td class='issues'>
                         
@@ -741,7 +764,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>15 days</td>
+                    <td class='age'>16 days</td>
                     <td class='assignee'>alagishev</td>
                     <td class='issues'>
                         
@@ -766,7 +789,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>16 days</td>
+                    <td class='age'>17 days</td>
                     <td class='assignee'>alagishev</td>
                     <td class='issues'>
                         
@@ -791,7 +814,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>16 days</td>
+                    <td class='age'>17 days</td>
                     <td class='assignee'>alagishev</td>
                     <td class='issues'>
                         
@@ -812,11 +835,11 @@
                     <td class='status'>Not Draft</td>
                     <td class='ci'>
                         
-                        <span class='ci-mark ci-green' title='No failing checks'>green</span>
+                        <span class='ci-mark ci-progress' title='Checks are still running'>in progress</span>
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>16 days</td>
+                    <td class='age'>17 days</td>
                     <td class='assignee'>alagishev</td>
                     <td class='issues'>
                         
@@ -841,7 +864,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>16 days</td>
+                    <td class='age'>17 days</td>
                     <td class='assignee'>alagishev</td>
                     <td class='issues'>
                         
@@ -866,7 +889,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>18 days</td>
+                    <td class='age'>19 days</td>
                     <td class='assignee'>alagishev</td>
                     <td class='issues'>
                         
@@ -893,7 +916,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>19 days</td>
+                    <td class='age'>20 days</td>
                     <td class='assignee'>alagishev</td>
                     <td class='issues'>
                         
@@ -920,7 +943,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>20 days</td>
+                    <td class='age'>21 days</td>
                     <td class='assignee'>alagishev</td>
                     <td class='issues'>
                         
@@ -945,7 +968,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>21 days</td>
+                    <td class='age'>22 days</td>
                     <td class='assignee'>alagishev</td>
                     <td class='issues'>
                         
@@ -972,7 +995,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>21 days</td>
+                    <td class='age'>22 days</td>
                     <td class='assignee'>alagishev</td>
                     <td class='issues'>
                         
@@ -984,31 +1007,6 @@
                         
                             <span class="attention-icon">❗</span>
                             <div class="attention-text">PR open for more than 10 days</div>
-                        
-                    </td>
-                </tr>
-                
-                <tr class='color-0' data-status='Not Draft' data-user-group='other-bots' data-repo-group='monorepo'>
-                    <td class='repo'>Netcracker/qubership-apihub</td>
-                    <td class='title'><a href='https://github.com/Netcracker/qubership-apihub/pull/1157' target='_blank'>chore: deps: Update dependency ajv to ^8.20.0</a></td>
-                    <td class='author'>renovate[bot]</td>
-                    <td class='status'>Not Draft</td>
-                    <td class='ci'>
-                        
-                        <span class='ci-mark ci-red' title='At least one check failed'>red</span>
-                        
-                    </td>
-                    <td class='approval'>not approved yet</td>
-                    <td class='age'>23 days</td>
-                    <td class='assignee'>alagishev</td>
-                    <td class='issues'>
-                        
-                    </td>
-                    <td class='comment'><div class='comment-clip' title='Ajv 8.15/8.17 replaces `uri-js` with `fast-uri`. APIHUB registers `ajv-formats`, and its OpenAPI and MCP schemas use `uri` and `uri-reference`, so this update can change document validation results. Please add regression coverage for the supported URI and URI-reference forms, including edge cases, and confirm that validation results remain compatible before merging. See the dependency compatibili…'>Ajv 8.15/8.17 replaces `uri-js` with `fast-uri`. APIHUB registers `ajv-formats`, and its OpenAPI and MCP schemas use `uri` and `uri-reference`, so this update…</div></td>
-                    <td class='attention'>
-                        
-                            <span class="attention-icon">❗</span>
-                            <div class="attention-text">PR open for more than 10 days<br/>No linked issues and not assigned to any GitHub Project</div>
                         
                     </td>
                 </tr>
@@ -1029,7 +1027,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>104 days</td>
+                    <td class='age'>105 days</td>
                     <td class='assignee'>alagishev</td>
                     <td class='issues'>
                         
@@ -1074,7 +1072,7 @@
                         
                     </td>
                     <td class='approval'>approved</td>
-                    <td class='age'>61 days</td>
+                    <td class='age'>62 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -1099,7 +1097,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>94 days</td>
+                    <td class='age'>95 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -1126,7 +1124,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>98 days</td>
+                    <td class='age'>99 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -1151,7 +1149,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>99 days</td>
+                    <td class='age'>100 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -1178,7 +1176,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>104 days</td>
+                    <td class='age'>105 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -1205,7 +1203,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>181 days</td>
+                    <td class='age'>182 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -1230,7 +1228,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>244 days</td>
+                    <td class='age'>245 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -1260,7 +1258,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>50 days</td>
+                    <td class='age'>51 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -1287,7 +1285,7 @@
                         
                     </td>
                     <td class='approval'>approved</td>
-                    <td class='age'>60 days</td>
+                    <td class='age'>61 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -1312,7 +1310,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>77 days</td>
+                    <td class='age'>78 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -1339,7 +1337,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>175 days</td>
+                    <td class='age'>176 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -1364,7 +1362,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>495 days</td>
+                    <td class='age'>496 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -1391,7 +1389,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>574 days</td>
+                    <td class='age'>575 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -1418,7 +1416,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>574 days</td>
+                    <td class='age'>575 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -1445,7 +1443,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>638 days</td>
+                    <td class='age'>639 days</td>
                     <td class='assignee'>zloiadil</td>
                     <td class='issues'>
                         
@@ -1475,7 +1473,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>64 days</td>
+                    <td class='age'>65 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -1502,7 +1500,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>144 days</td>
+                    <td class='age'>145 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -1527,7 +1525,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>225 days</td>
+                    <td class='age'>226 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -1557,7 +1555,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>125 days</td>
+                    <td class='age'>126 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -1594,7 +1592,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>359 days</td>
+                    <td class='age'>360 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -1624,7 +1622,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>225 days</td>
+                    <td class='age'>226 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -1649,7 +1647,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>225 days</td>
+                    <td class='age'>226 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -1674,7 +1672,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>239 days</td>
+                    <td class='age'>240 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -1699,7 +1697,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>316 days</td>
+                    <td class='age'>317 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -1724,7 +1722,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>316 days</td>
+                    <td class='age'>317 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -1753,7 +1751,12 @@
                     
                 
                 
-                <tr class='color-4' data-status='Not Draft' data-user-group='humans' data-repo-group='archived'>
+            
+                
+                    
+                
+                
+                <tr class='color-0' data-status='Not Draft' data-user-group='humans' data-repo-group='archived'>
                     <td class='repo'>Netcracker/qubership-apihub-compatibility-suites</td>
                     <td class='title'><a href='https://github.com/Netcracker/qubership-apihub-compatibility-suites/pull/35' target='_blank'>feat: rules reclassification part 1</a></td>
                     <td class='author'>vOrigins</td>
@@ -1764,7 +1767,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>292 days</td>
+                    <td class='age'>293 days</td>
                     <td class='assignee'>b41ex</td>
                     <td class='issues'>
                         
@@ -1780,7 +1783,7 @@
                     </td>
                 </tr>
                 
-                <tr class='color-4' data-status='Draft' data-user-group='humans' data-repo-group='archived'>
+                <tr class='color-0' data-status='Draft' data-user-group='humans' data-repo-group='archived'>
                     <td class='repo'>Netcracker/qubership-apihub-compatibility-suites</td>
                     <td class='title'><a href='https://github.com/Netcracker/qubership-apihub-compatibility-suites/pull/34' target='_blank'>fix: exclude openapi-only test ids for non-openapi specs</a></td>
                     <td class='author'>vOrigins</td>
@@ -1791,7 +1794,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>300 days</td>
+                    <td class='age'>301 days</td>
                     <td class='assignee'>b41ex</td>
                     <td class='issues'>
                         
@@ -1812,27 +1815,7 @@
                     
                 
                 
-            
-                
-                    
-                
-                
-            
-                
-                    
-                
-                
-            
-                
-                    
-                
-                
-            
-                
-                    
-                
-                
-                <tr class='color-4' data-status='Draft' data-user-group='humans' data-repo-group='archived'>
+                <tr class='color-1' data-status='Draft' data-user-group='humans' data-repo-group='archived'>
                     <td class='repo'>Netcracker/qubership-apihub-api-diff</td>
                     <td class='title'><a href='https://github.com/Netcracker/qubership-apihub-api-diff/pull/68' target='_blank'>feat: introduce classifyRuleId's for rules</a></td>
                     <td class='author'>b41ex</td>
@@ -1843,7 +1826,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>256 days</td>
+                    <td class='age'>257 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -1859,7 +1842,7 @@
                     </td>
                 </tr>
                 
-                <tr class='color-4' data-status='Not Draft' data-user-group='humans' data-repo-group='archived'>
+                <tr class='color-1' data-status='Not Draft' data-user-group='humans' data-repo-group='archived'>
                     <td class='repo'>Netcracker/qubership-apihub-api-diff</td>
                     <td class='title'><a href='https://github.com/Netcracker/qubership-apihub-api-diff/pull/64' target='_blank'>feat: rules reclassification part 1</a></td>
                     <td class='author'>vOrigins</td>
@@ -1870,7 +1853,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>292 days</td>
+                    <td class='age'>293 days</td>
                     <td class='assignee'>b41ex</td>
                     <td class='issues'>
                         
@@ -1896,7 +1879,142 @@
                     
                 
                 
-                <tr class='color-1' data-status='Draft' data-user-group='humans' data-repo-group='archived'>
+            
+                
+                    
+                
+                
+            
+                
+                    
+                
+                
+            
+                
+                    
+                
+                
+            
+                
+                    
+                
+                
+            
+                
+                    
+                
+                
+                <tr class='color-3' data-status='Not Draft' data-user-group='dependabot' data-repo-group='archived'>
+                    <td class='repo'>Netcracker/qubership-apihub-traffic-analyzer</td>
+                    <td class='title'><a href='https://github.com/Netcracker/qubership-apihub-traffic-analyzer/pull/38' target='_blank'>chore: deps: bump github.com/minio/minio-go/v7 from 7.0.97 to 7.0.100 in /qubership-apihub-traffic-analyzer</a></td>
+                    <td class='author'>dependabot[bot]</td>
+                    <td class='status'>Not Draft</td>
+                    <td class='ci'>
+                        
+                        <span class='ci-mark ci-red' title='At least one check failed'>red</span>
+                        
+                    </td>
+                    <td class='approval'>not approved yet</td>
+                    <td class='age'>261 days</td>
+                    <td class='assignee'>Empty</td>
+                    <td class='issues'>
+                        
+                    </td>
+                    <td class='comment'><div class='comment-clip' title='### Labels The following labels could not be found: `dependencies`, `go`. Please create them before Dependabot can add them to a pull request. Please fix the above issues or remove invalid values from `dependabot.yml`.'>### Labels The following labels could not be found: `dependencies`, `go`. Please create them before Dependabot can add them to a pull request. Please fix the a…</div></td>
+                    <td class='attention'>
+                        
+                            <span class="attention-icon">❗</span>
+                            <div class="attention-text">PR open for more than 10 days<br/>No linked issues and not assigned to any GitHub Project</div>
+                        
+                    </td>
+                </tr>
+                
+                <tr class='color-3' data-status='Not Draft' data-user-group='dependabot' data-repo-group='archived'>
+                    <td class='repo'>Netcracker/qubership-apihub-traffic-analyzer</td>
+                    <td class='title'><a href='https://github.com/Netcracker/qubership-apihub-traffic-analyzer/pull/37' target='_blank'>chore: deps: bump github.com/fatih/color from 1.18.0 to 1.19.0 in /qubership-apihub-traffic-analyzer</a></td>
+                    <td class='author'>dependabot[bot]</td>
+                    <td class='status'>Not Draft</td>
+                    <td class='ci'>
+                        
+                        <span class='ci-mark ci-none'>no checks</span>
+                        
+                    </td>
+                    <td class='approval'>not approved yet</td>
+                    <td class='age'>275 days</td>
+                    <td class='assignee'>Empty</td>
+                    <td class='issues'>
+                        
+                    </td>
+                    <td class='comment'><div class='comment-clip' title='### Labels The following labels could not be found: `dependencies`, `go`. Please create them before Dependabot can add them to a pull request. Please fix the above issues or remove invalid values from `dependabot.yml`.'>### Labels The following labels could not be found: `dependencies`, `go`. Please create them before Dependabot can add them to a pull request. Please fix the a…</div></td>
+                    <td class='attention'>
+                        
+                            <span class="attention-icon">❗</span>
+                            <div class="attention-text">PR open for more than 10 days<br/>No linked issues and not assigned to any GitHub Project</div>
+                        
+                    </td>
+                </tr>
+                
+                <tr class='color-3' data-status='Not Draft' data-user-group='dependabot' data-repo-group='archived'>
+                    <td class='repo'>Netcracker/qubership-apihub-traffic-analyzer</td>
+                    <td class='title'><a href='https://github.com/Netcracker/qubership-apihub-traffic-analyzer/pull/35' target='_blank'>chore: deps: bump github.com/xuri/excelize/v2 from 2.8.1 to 2.10.1 in /qubership-apihub-traffic-analyzer</a></td>
+                    <td class='author'>dependabot[bot]</td>
+                    <td class='status'>Not Draft</td>
+                    <td class='ci'>
+                        
+                        <span class='ci-mark ci-none'>no checks</span>
+                        
+                    </td>
+                    <td class='approval'>not approved yet</td>
+                    <td class='age'>296 days</td>
+                    <td class='assignee'>Empty</td>
+                    <td class='issues'>
+                        
+                    </td>
+                    <td class='comment'><div class='comment-clip' title='### Labels The following labels could not be found: `dependencies`, `go`. Please create them before Dependabot can add them to a pull request. Please fix the above issues or remove invalid values from `dependabot.yml`.'>### Labels The following labels could not be found: `dependencies`, `go`. Please create them before Dependabot can add them to a pull request. Please fix the a…</div></td>
+                    <td class='attention'>
+                        
+                            <span class="attention-icon">❗</span>
+                            <div class="attention-text">PR open for more than 10 days<br/>No linked issues and not assigned to any GitHub Project</div>
+                        
+                    </td>
+                </tr>
+                
+                <tr class='color-3' data-status='Not Draft' data-user-group='dependabot' data-repo-group='archived'>
+                    <td class='repo'>Netcracker/qubership-apihub-traffic-analyzer</td>
+                    <td class='title'><a href='https://github.com/Netcracker/qubership-apihub-traffic-analyzer/pull/34' target='_blank'>chore: deps: bump github.com/sirupsen/logrus from 1.9.3 to 1.9.4 in /qubership-apihub-traffic-analyzer</a></td>
+                    <td class='author'>dependabot[bot]</td>
+                    <td class='status'>Not Draft</td>
+                    <td class='ci'>
+                        
+                        <span class='ci-mark ci-none'>no checks</span>
+                        
+                    </td>
+                    <td class='approval'>not approved yet</td>
+                    <td class='age'>338 days</td>
+                    <td class='assignee'>Empty</td>
+                    <td class='issues'>
+                        
+                    </td>
+                    <td class='comment'><div class='comment-clip' title='### Labels The following labels could not be found: `dependencies`, `go`. Please create them before Dependabot can add them to a pull request. Please fix the above issues or remove invalid values from `dependabot.yml`.'>### Labels The following labels could not be found: `dependencies`, `go`. Please create them before Dependabot can add them to a pull request. Please fix the a…</div></td>
+                    <td class='attention'>
+                        
+                            <span class="attention-icon">❗</span>
+                            <div class="attention-text">PR open for more than 10 days<br/>No linked issues and not assigned to any GitHub Project</div>
+                        
+                    </td>
+                </tr>
+                
+            
+                
+                    
+                
+                
+            
+                
+                    
+                
+                
+                <tr class='color-0' data-status='Draft' data-user-group='humans' data-repo-group='archived'>
                     <td class='repo'>Netcracker/qubership-apihub-api-doc-viewer</td>
                     <td class='title'><a href='https://github.com/Netcracker/qubership-apihub-api-doc-viewer/pull/83' target='_blank'>feat!: New `OpenApiOperationViewer` and `OpenApiOperationDiffsViewer` instead of legacy analogues from `apispec-view`</a></td>
                     <td class='author'>JayLim2</td>
@@ -1907,7 +2025,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>64 days</td>
+                    <td class='age'>65 days</td>
                     <td class='assignee'>alagishev</td>
                     <td class='issues'>
                         
@@ -1922,126 +2040,6 @@
                         
                     </td>
                 </tr>
-                
-            
-                
-                    
-                
-                
-            
-                
-                    
-                
-                
-            
-                
-                    
-                
-                
-                <tr class='color-4' data-status='Not Draft' data-user-group='dependabot' data-repo-group='archived'>
-                    <td class='repo'>Netcracker/qubership-apihub-traffic-analyzer</td>
-                    <td class='title'><a href='https://github.com/Netcracker/qubership-apihub-traffic-analyzer/pull/38' target='_blank'>chore: deps: bump github.com/minio/minio-go/v7 from 7.0.97 to 7.0.100 in /qubership-apihub-traffic-analyzer</a></td>
-                    <td class='author'>dependabot[bot]</td>
-                    <td class='status'>Not Draft</td>
-                    <td class='ci'>
-                        
-                        <span class='ci-mark ci-red' title='At least one check failed'>red</span>
-                        
-                    </td>
-                    <td class='approval'>not approved yet</td>
-                    <td class='age'>260 days</td>
-                    <td class='assignee'>Empty</td>
-                    <td class='issues'>
-                        
-                    </td>
-                    <td class='comment'><div class='comment-clip' title='### Labels The following labels could not be found: `dependencies`, `go`. Please create them before Dependabot can add them to a pull request. Please fix the above issues or remove invalid values from `dependabot.yml`.'>### Labels The following labels could not be found: `dependencies`, `go`. Please create them before Dependabot can add them to a pull request. Please fix the a…</div></td>
-                    <td class='attention'>
-                        
-                            <span class="attention-icon">❗</span>
-                            <div class="attention-text">PR open for more than 10 days<br/>No linked issues and not assigned to any GitHub Project</div>
-                        
-                    </td>
-                </tr>
-                
-                <tr class='color-4' data-status='Not Draft' data-user-group='dependabot' data-repo-group='archived'>
-                    <td class='repo'>Netcracker/qubership-apihub-traffic-analyzer</td>
-                    <td class='title'><a href='https://github.com/Netcracker/qubership-apihub-traffic-analyzer/pull/37' target='_blank'>chore: deps: bump github.com/fatih/color from 1.18.0 to 1.19.0 in /qubership-apihub-traffic-analyzer</a></td>
-                    <td class='author'>dependabot[bot]</td>
-                    <td class='status'>Not Draft</td>
-                    <td class='ci'>
-                        
-                        <span class='ci-mark ci-none'>no checks</span>
-                        
-                    </td>
-                    <td class='approval'>not approved yet</td>
-                    <td class='age'>274 days</td>
-                    <td class='assignee'>Empty</td>
-                    <td class='issues'>
-                        
-                    </td>
-                    <td class='comment'><div class='comment-clip' title='### Labels The following labels could not be found: `dependencies`, `go`. Please create them before Dependabot can add them to a pull request. Please fix the above issues or remove invalid values from `dependabot.yml`.'>### Labels The following labels could not be found: `dependencies`, `go`. Please create them before Dependabot can add them to a pull request. Please fix the a…</div></td>
-                    <td class='attention'>
-                        
-                            <span class="attention-icon">❗</span>
-                            <div class="attention-text">PR open for more than 10 days<br/>No linked issues and not assigned to any GitHub Project</div>
-                        
-                    </td>
-                </tr>
-                
-                <tr class='color-4' data-status='Not Draft' data-user-group='dependabot' data-repo-group='archived'>
-                    <td class='repo'>Netcracker/qubership-apihub-traffic-analyzer</td>
-                    <td class='title'><a href='https://github.com/Netcracker/qubership-apihub-traffic-analyzer/pull/35' target='_blank'>chore: deps: bump github.com/xuri/excelize/v2 from 2.8.1 to 2.10.1 in /qubership-apihub-traffic-analyzer</a></td>
-                    <td class='author'>dependabot[bot]</td>
-                    <td class='status'>Not Draft</td>
-                    <td class='ci'>
-                        
-                        <span class='ci-mark ci-none'>no checks</span>
-                        
-                    </td>
-                    <td class='approval'>not approved yet</td>
-                    <td class='age'>295 days</td>
-                    <td class='assignee'>Empty</td>
-                    <td class='issues'>
-                        
-                    </td>
-                    <td class='comment'><div class='comment-clip' title='### Labels The following labels could not be found: `dependencies`, `go`. Please create them before Dependabot can add them to a pull request. Please fix the above issues or remove invalid values from `dependabot.yml`.'>### Labels The following labels could not be found: `dependencies`, `go`. Please create them before Dependabot can add them to a pull request. Please fix the a…</div></td>
-                    <td class='attention'>
-                        
-                            <span class="attention-icon">❗</span>
-                            <div class="attention-text">PR open for more than 10 days<br/>No linked issues and not assigned to any GitHub Project</div>
-                        
-                    </td>
-                </tr>
-                
-                <tr class='color-4' data-status='Not Draft' data-user-group='dependabot' data-repo-group='archived'>
-                    <td class='repo'>Netcracker/qubership-apihub-traffic-analyzer</td>
-                    <td class='title'><a href='https://github.com/Netcracker/qubership-apihub-traffic-analyzer/pull/34' target='_blank'>chore: deps: bump github.com/sirupsen/logrus from 1.9.3 to 1.9.4 in /qubership-apihub-traffic-analyzer</a></td>
-                    <td class='author'>dependabot[bot]</td>
-                    <td class='status'>Not Draft</td>
-                    <td class='ci'>
-                        
-                        <span class='ci-mark ci-none'>no checks</span>
-                        
-                    </td>
-                    <td class='approval'>not approved yet</td>
-                    <td class='age'>337 days</td>
-                    <td class='assignee'>Empty</td>
-                    <td class='issues'>
-                        
-                    </td>
-                    <td class='comment'><div class='comment-clip' title='### Labels The following labels could not be found: `dependencies`, `go`. Please create them before Dependabot can add them to a pull request. Please fix the above issues or remove invalid values from `dependabot.yml`.'>### Labels The following labels could not be found: `dependencies`, `go`. Please create them before Dependabot can add them to a pull request. Please fix the a…</div></td>
-                    <td class='attention'>
-                        
-                            <span class="attention-icon">❗</span>
-                            <div class="attention-text">PR open for more than 10 days<br/>No linked issues and not assigned to any GitHub Project</div>
-                        
-                    </td>
-                </tr>
-                
-            
-                
-                    
-                
                 
             
                 
@@ -2074,7 +2072,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>303 days</td>
+                    <td class='age'>304 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -2099,7 +2097,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>303 days</td>
+                    <td class='age'>304 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -2128,12 +2126,7 @@
                     
                 
                 
-            
-                
-                    
-                
-                
-                <tr class='color-3' data-status='Not Draft' data-user-group='humans' data-repo-group='archived'>
+                <tr class='color-2' data-status='Not Draft' data-user-group='humans' data-repo-group='archived'>
                     <td class='repo'>Netcracker/qubership-apihub-api-processor</td>
                     <td class='title'><a href='https://github.com/Netcracker/qubership-apihub-api-processor/pull/126' target='_blank'>chore: refactor the api-processor test helpers</a></td>
                     <td class='author'>makeev-pavel</td>
@@ -2144,7 +2137,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>91 days</td>
+                    <td class='age'>92 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -2160,7 +2153,7 @@
                     </td>
                 </tr>
                 
-                <tr class='color-3' data-status='Not Draft' data-user-group='humans' data-repo-group='archived'>
+                <tr class='color-2' data-status='Not Draft' data-user-group='humans' data-repo-group='archived'>
                     <td class='repo'>Netcracker/qubership-apihub-api-processor</td>
                     <td class='title'><a href='https://github.com/Netcracker/qubership-apihub-api-processor/pull/125' target='_blank'>fix: report an operation change only from the pair that owns it</a></td>
                     <td class='author'>makeev-pavel</td>
@@ -2171,7 +2164,7 @@
                         
                     </td>
                     <td class='approval'>approved</td>
-                    <td class='age'>96 days</td>
+                    <td class='age'>97 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -2187,7 +2180,7 @@
                     </td>
                 </tr>
                 
-                <tr class='color-3' data-status='Not Draft' data-user-group='humans' data-repo-group='archived'>
+                <tr class='color-2' data-status='Not Draft' data-user-group='humans' data-repo-group='archived'>
                     <td class='repo'>Netcracker/qubership-apihub-api-processor</td>
                     <td class='title'><a href='https://github.com/Netcracker/qubership-apihub-api-processor/pull/122' target='_blank'>feat: report an operationId collision only when the documents differ</a></td>
                     <td class='author'>makeev-pavel</td>
@@ -2198,7 +2191,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>98 days</td>
+                    <td class='age'>99 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -2214,7 +2207,7 @@
                     </td>
                 </tr>
                 
-                <tr class='color-3' data-status='Draft' data-user-group='humans' data-repo-group='archived'>
+                <tr class='color-2' data-status='Draft' data-user-group='humans' data-repo-group='archived'>
                     <td class='repo'>Netcracker/qubership-apihub-api-processor</td>
                     <td class='title'><a href='https://github.com/Netcracker/qubership-apihub-api-processor/pull/107' target='_blank'>docs: plan for split APIHUB validation results by specification type</a></td>
                     <td class='author'>b41ex</td>
@@ -2225,7 +2218,7 @@
                         
                     </td>
                     <td class='approval'>not approved yet</td>
-                    <td class='age'>147 days</td>
+                    <td class='age'>148 days</td>
                     <td class='assignee'>Empty</td>
                     <td class='issues'>
                         
@@ -2238,6 +2231,11 @@
                         
                     </td>
                 </tr>
+                
+            
+                
+                    
+                
                 
             
                 
